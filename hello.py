@@ -1,0 +1,6 @@
+print("Hello World")
+print("This is my first python challenge")
+print("My name is Joy Kibui")
+print("This is my Day one of Kuza python challenge journey")
+print("I live in Kikuyu")
+print("A fun fact about me is that when i find something interesting i will gpo and learn it")
